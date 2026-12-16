@@ -21,7 +21,14 @@ import {
 } from "lucide-react";
 import { FaGithub, FaInstagram, FaLinkedin } from "react-icons/fa";
 
-const EMAIL = "emailkamu@gmail.com"; // ganti dengan email aslimu
+const EMAIL = "2406089@itg.ac.id";
+
+// Tautan profil sosial media (TC-07) - ganti dengan akun asli kamu
+const SOCIALS = {
+  github: "https://github.com/2406089-SuryaKresna",
+  instagram: "https://www.instagram.com/sryakrsnaa_?hvrq=MWN3cmhwamU1MnVrYw==",
+  linkedin: "https://www.linkedin.com/in/USERNAME_LINKEDIN_KAMU",
+};
 
 const skills = [
   "HTML",
@@ -40,21 +47,22 @@ const projects = [
     desc: "Website portofolio pribadi untuk memperkenalkan diri, menampilkan kemampuan, dan hasil karya.",
     tech: ["Next.js", "Tailwind CSS", "React"],
     icon: Code2,
-    link: "https://github.com/2406089-SuryaKresna/Praktikum_Web_2026", // ganti dengan link aslimu
+    // TC-05: arahkan ke repo/live demo masing-masing proyek
+    link: "https://2406089-deploy.vercel.app/",
   },
   {
     title: "Sistem Informasi Akademik",
     desc: "Website untuk mengelola informasi mahasiswa, jadwal kuliah, dan data akademik.",
     tech: ["HTML", "CSS", "JavaScript"],
     icon: GraduationCap,
-    link: "https://github.com/2406089-SuryaKresna/Praktikum_Web_2026",
+    link: "https://aisnet.itg.ac.id/",
   },
   {
     title: "Website Katalog Produk",
     desc: "Website katalog produk dengan tampilan modern dan responsif untuk menampilkan berbagai produk.",
     tech: ["React", "Tailwind CSS", "JavaScript"],
     icon: Monitor,
-    link: "https://github.com/2406089-SuryaKresna/Praktikum_Web_2026",
+    link: "https://github.com/2406089SuryaKresna/IFRWP5149_2406089_LabAlat",
   },
 ];
 
@@ -92,6 +100,15 @@ export default function HomePage() {
         </div>
       </header>
 
+      {/* Menu mobile: nav utama disembunyikan di layar kecil */}
+      <nav className="md:hidden relative z-20 flex justify-center gap-5 border-b border-slate-800 bg-slate-950/80 px-4 py-2 text-xs text-slate-300">
+        <a href="#home" className="hover:text-sky-400">Home</a>
+        <a href="#about" className="hover:text-sky-400">About</a>
+        <a href="#skills" className="hover:text-sky-400">Skills</a>
+        <a href="#projects" className="hover:text-sky-400">Projects</a>
+        <a href="#contact" className="hover:text-sky-400">Contact</a>
+      </nav>
+
       <main className="relative z-10 max-w-6xl mx-auto px-6">
 
         {/* Hero Section */}
@@ -109,7 +126,7 @@ export default function HomePage() {
           </h2>
 
           <h3 className="text-2xl md:text-3xl font-semibold text-slate-300">
-            Web Developer
+            Mahasiswa Teknik Informatika
           </h3>
 
           <p className="max-w-2xl text-slate-400 text-base md:text-lg leading-relaxed">
@@ -283,7 +300,7 @@ export default function HomePage() {
             </p>
 
             <a
-              href={`https://mail.google.com/mail/?view=cm&fs=1&to=${EMAIL}&su=Halo%20dari%20Portfolio`}
+              href={`https://mail.google.com/mail/u/0/#inbox?compose=new`}
               target="_blank"
               rel="noreferrer"
               className="relative z-10 inline-flex items-center justify-center rounded-md bg-sky-500 hover:bg-sky-600 text-slate-950 px-5 py-2.5 text-sm font-medium transition-colors"
@@ -294,7 +311,8 @@ export default function HomePage() {
 
             <div className="flex justify-center gap-6 pt-4">
               <a
-                href="https://github.com/"
+                href={SOCIALS.github}
+                aria-label="GitHub"
                 target="_blank"
                 rel="noreferrer"
                 className="text-slate-400 hover:text-sky-400"
@@ -303,7 +321,8 @@ export default function HomePage() {
               </a>
 
               <a
-                href="https://instagram.com/"
+                href={SOCIALS.instagram}
+                aria-label="Instagram"
                 target="_blank"
                 rel="noreferrer"
                 className="text-slate-400 hover:text-sky-400"
@@ -312,7 +331,8 @@ export default function HomePage() {
               </a>
 
               <a
-                href="https://linkedin.com/"
+                href={SOCIALS.linkedin}
+                aria-label="LinkedIn"
                 target="_blank"
                 rel="noreferrer"
                 className="text-slate-400 hover:text-sky-400"

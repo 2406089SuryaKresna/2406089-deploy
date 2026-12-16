@@ -1,40 +1,31 @@
-<<<<<<< HEAD
-# Devloy-Web-Next.JS
-=======
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
-
-## Getting Started
-
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
->>>>>>> ac4dfb4 (Deploy Web)
+# Nama Aplikasi Web Anda (Contoh: Sistem Manajemen Proyek & Portofolio)
+Modul 11: Pengujian Black-Box Testing & Dokumentasi Sistem | Praktikum Pemrograman Web
+Aplikasi web full-stack modern yang dikembangkan menggunakan **Next.js 16 (App Router)**,
+**Tailwind CSS**, dan basis data **MySQL (Laragon)** sebagai luaran Praktikum Pemrograman Web
+(IFRWP5151).
+## 1. Fitur Utama Aplikasi
+- Autentikasi Pengguna (Registrasi, Login dengan enkripsi bcrypt, dan Logout).
+- Manajemen Sesi Aman berbasis HTTP-Only Cookie & Proteksi Rute (`proxy.ts`).
+- Operasi CRUD Data Terintegrasi dengan MySQL Laragon melalui Prisma ORM.
+- Antarmuka Responsif berbasis Tailwind CSS & Komponen Modern.
+## 2. Teknologi yang Digunakan (Tech Stack)
+- **Framework:** Next.js 16 (React 19, TypeScript)
+- **Styling & UI:** Tailwind CSS, shadcn/ui, Lucide React
+- **Database & ORM:** MySQL (Laragon), Prisma ORM
+- **Deployment:** Vercel Cloud Platform
+## 3. Panduan Instalasi Lokal
+1. Clone repositori ini ke komputer lokal:
+ `git clone https://github.com/USERNAME_ANDA/NAMA_REPO.git`
+2. Masuk ke direktori proyek dan instal dependensi:
+ `npm install`
+3. Salin berkas `.env.example` menjadi `.env` dan sesuaikan koneksi MySQL Laragon:
+ `DATABASE_URL="mysql://root:@127.0.0.1:3306/nama_database"`
+4. Sinkronkan skema tabel ke MySQL Laragon (atau impor berkas `database.sql` via HeidiSQL):
+ `npx prisma db push`
+5. Jalankan server pengembangan:
+ `npm run dev`
+## 4. Batasan Sistem (System Limitations)
+- Aplikasi dijalankan pada lingkungan server lokal Laragon (Port 3306) untuk modul yang
+membutuhkan basis data relasional.
+- Belum mendukung fitur pemulihan kata sandi (forgot password) melalui layanan SMTP email
+eksternal.
